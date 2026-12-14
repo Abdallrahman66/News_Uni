@@ -5,6 +5,7 @@ import 'app_error_handler.dart';
 // return await firebaseAuth.signInWithEmailAndPassword(...);
 // });
 // }
+
 Future<T> safeCall<T>(Future<T> Function() action) async {
   try {
     return await action();

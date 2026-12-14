@@ -56,18 +56,3 @@ class _AllNewsScreenState extends State<AllNewsScreen> {
   }
 }
 
-class HomeSScreen extends StatefulWidget {
-  const HomeSScreen({super.key});
-
-  @override
-  State<HomeSScreen> createState() => _HomeSScreenState();
-}
-
-class _HomeSScreenState extends State<HomeSScreen> {
-  @override
-  Widget build(BuildContext context) {
-    return const Scaffold();
-  }
-}
-
-
